@@ -1,0 +1,9 @@
+<suite name="Yatra Suite">
+    <test name="All Tests">
+        <classes>
+        <class name="tests.OffersTest"/>
+        <class name="tests.ScreenshotTest"/>
+        <class name="tests.HolidayPackagesTest"/>
+    </classes>
+    </test>
+</suite>
